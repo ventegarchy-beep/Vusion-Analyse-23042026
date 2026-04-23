@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vusion (VU) — Mise à Jour 23/04/2026 — Réaction Marché Confirmée</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#04060f;--surface:#080c18;--surface2:#0d1226;--border:#131a30;
+    --heading:#eef0ff;--text:#b8bde0;--sub:#6872a8;
+    --green:#34d399;--red:#f87171;--yellow:#fbbf24;--orange:#fb923c;
+    --blue:#38bdf8;--purple:#c084fc;--indigo:#818cf8;
+  }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:'Exo 2',sans-serif;font-size:15px;line-height:1.65}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px 60px}
+
+  .hero{position:relative;padding:52px 36px 44px;border-bottom:1px solid var(--border);overflow:hidden}
+  .hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 80% at 80% 40%,rgba(52,211,153,0.09) 0%,transparent 70%);pointer-events:none}
+  .badge{display:inline-flex;align-items:center;gap:8px;background:rgba(52,211,153,0.10);border:1px solid rgba(52,211,153,0.3);border-radius:20px;padding:4px 16px;font-size:11.5px;font-weight:700;letter-spacing:.06em;color:var(--green);text-transform:uppercase;margin-bottom:18px}
+  h1{font-size:2.8rem;font-weight:700;color:var(--heading);letter-spacing:-.02em;line-height:1.1;margin-bottom:4px}
+  h1 span{color:var(--green)}
+  .hero-ct{font-size:13px;color:var(--sub);margin-bottom:14px;padding:6px 0;border-bottom:1px solid var(--border)}
+  .hero-ct strong{color:var(--text)}
+  .tagline{font-size:1.05rem;color:var(--sub);font-style:italic;margin-bottom:22px;max-width:700px}
+  .course-line{font-family:'JetBrains Mono',monospace;font-size:1.6rem;font-weight:700;color:var(--heading);display:flex;align-items:center;gap:12px;margin-bottom:10px;flex-wrap:wrap}
+  .upb{font-size:1rem;padding:4px 12px;border-radius:8px;background:rgba(52,211,153,0.12);color:var(--green);border:1px solid rgba(52,211,153,0.22);font-weight:700}
+  .hmeta{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:12.5px;color:var(--sub)}
+  .hmeta strong{color:var(--text)}
+  .npc{font-size:11px;color:#4a5080;font-style:italic;margin-top:14px;padding-top:12px;border-top:1px solid var(--border)}
+
+  /* REBOND CONFIRMÉ BOX */
+  .rebond-box{background:rgba(52,211,153,0.08);border:2px solid rgba(52,211,153,0.45);border-radius:14px;padding:20px 24px;margin-top:18px;position:relative;overflow:hidden}
+  .rebond-box::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--green),var(--blue))}
+  .rebond-box h2{color:var(--green);font-size:1rem;font-weight:700;margin-bottom:14px}
+  .rb-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .rk{background:rgba(52,211,153,0.07);border:1px solid rgba(52,211,153,0.2);border-radius:10px;padding:14px;text-align:center}
+  .rkl{font-size:10.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--sub);margin-bottom:6px}
+  .rkv{font-family:'JetBrains Mono',monospace;font-size:1.25rem;font-weight:700;color:var(--green)}
+  .rks{font-size:11.5px;color:#6872a8;margin-top:4px}
+  .rkv.y{color:var(--yellow)}
+  .rkv.b{color:var(--blue)}
+
+  /* BILAN BOX */
+  .bilan{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:20px;margin-top:14px;position:relative;overflow:hidden}
+  .bilan::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--green)}
+  .bilan h3{color:var(--green);font-size:.95rem;font-weight:700;margin-bottom:10px}
+  .bl-row{display:flex;align-items:center;gap:14px;padding:8px 0;border-bottom:1px solid rgba(19,26,48,0.5)}
+  .bl-row:last-child{border-bottom:none}
+  .bl-label{font-size:12px;font-weight:700;color:var(--sub);min-width:140px}
+  .bl-val{font-family:'JetBrains Mono',monospace;font-size:.95rem;font-weight:700}
+  .bl-val.g{color:var(--green)}.bl-val.y{color:var(--yellow)}.bl-val.b{color:var(--blue)}.bl-val.r{color:var(--red)}
+  .bl-comment{font-size:12.5px;color:#6872a8;margin-left:auto}
+
+  section{margin-top:42px}
+  .stitle{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--green);margin-bottom:16px;display:flex;align-items:center;gap:10px}
+  .stitle::after{content:'';flex:1;height:1px;background:var(--border)}
+
+  .alert{display:flex;gap:12px;padding:14px 18px;border-radius:10px;margin-bottom:10px;border-left:3px solid;font-size:14px}
+  .alert .ico{font-size:1rem;flex-shrink:0;margin-top:1px}
+  .alert strong{display:block;font-size:12.5px;font-weight:700;margin-bottom:3px}
+  .ag{background:rgba(52,211,153,0.07);border-color:var(--green);color:#a7f3d0}.ag strong{color:var(--green)}
+  .aw{background:rgba(251,191,36,0.07);border-color:var(--yellow);color:#fde68a}.aw strong{color:var(--yellow)}
+  .ar{background:rgba(248,113,113,0.07);border-color:var(--red);color:#fecaca}.ar strong{color:var(--red)}
+  .ab{background:rgba(56,189,248,0.07);border-color:var(--blue);color:#bae6fd}.ab strong{color:var(--blue)}
+
+  .kg{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:12px}
+  .kpi{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px 14px 14px}
+  .kl{font-size:10.5px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--sub);margin-bottom:6px}
+  .kv{font-family:'JetBrains Mono',monospace;font-size:1.2rem;font-weight:700;color:var(--heading);line-height:1}
+  .kd{font-size:11px;margin-top:5px}
+  .ku{color:var(--green)}.kdn{color:var(--red)}.kn{color:var(--sub)}.kw{color:var(--yellow)}.ki{color:var(--indigo)}.kb{color:var(--blue)}
+  .ks{font-size:11px;color:var(--sub);margin-top:3px}
+
+  /* FIBONACCI UPDATED */
+  .fw{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:24px;margin-top:12px}
+  .fw h3{font-size:1rem;font-weight:700;color:var(--heading);margin-bottom:6px}
+  .fw p{font-size:13px;color:var(--sub);margin-bottom:16px}
+  .frow{display:grid;grid-template-columns:110px 1fr 100px;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid rgba(19,26,48,0.5)}
+  .frow:last-child{border-bottom:none}
+  .frow.cours{background:rgba(52,211,153,0.08);border-radius:7px;padding:9px 10px;margin:2px -10px;border:2px solid rgba(52,211,153,0.35)}
+  .frow.res{background:rgba(56,189,248,0.04);border-radius:6px;padding:7px 10px;margin:1px -10px;border:1px solid rgba(56,189,248,0.2)}
+  .frow.sup{background:rgba(52,211,153,0.04);border-radius:6px;padding:7px 10px;margin:1px -10px;border:1px solid rgba(52,211,153,0.15)}
+  .frow.ath{background:rgba(129,140,248,0.04);border-radius:6px;padding:7px 10px;margin:1px -10px;border:1px solid rgba(129,140,248,0.15)}
+  .flvl{font-family:'JetBrains Mono',monospace;font-size:11px;color:#6872a8;font-weight:600}
+  .frow.cours .flvl{color:var(--green);font-weight:700}
+  .frow.res .flvl{color:var(--blue)}
+  .frow.sup .flvl{color:var(--green)}
+  .frow.ath .flvl{color:var(--indigo)}
+  .fbw{background:rgba(255,255,255,0.04);border-radius:4px;height:7px}
+  .fb{height:7px;border-radius:4px}
+  .frow.cours .fb{background:var(--green)}
+  .frow.res .fb{background:rgba(56,189,248,0.4)}
+  .frow.sup .fb{background:rgba(52,211,153,0.35)}
+  .frow.ath .fb{background:rgba(129,140,248,0.3)}
+  .fb.n{background:rgba(129,140,248,0.15)}
+  .fp{font-family:'JetBrains Mono',monospace;font-size:12.5px;font-weight:700;color:var(--text);text-align:right}
+  .frow.cours .fp{color:var(--green);font-size:.95rem}
+  .frow.res .fp{color:var(--blue)}
+  .frow.sup .fp{color:var(--green)}
+  .frow.ath .fp{color:var(--indigo)}
+  .fnote{margin-top:12px;font-size:12.5px;color:var(--sub);padding:11px 14px;background:rgba(52,211,153,0.05);border-radius:8px;border-left:3px solid rgba(52,211,153,0.4);line-height:1.6}
+
+  /* CONSENSUS */
+  .cons-box{background:rgba(52,211,153,0.06);border:1px solid rgba(52,211,153,0.2);border-radius:10px;padding:18px 20px}
+  .cons-box .big{font-family:'JetBrains Mono',monospace;font-size:2rem;font-weight:700;color:var(--green);flex-shrink:0}
+  .cons-inner{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+
+  /* VERDICT */
+  .verdict{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:28px;margin-top:12px;position:relative;overflow:hidden}
+  .verdict::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--green),var(--blue))}
+  .verdict h3{font-size:1rem;font-weight:700;color:var(--heading);margin-bottom:12px}
+  .verdict p{font-size:14px;color:#6872a8;line-height:1.75;margin-bottom:12px}
+  .conclu{background:rgba(251,191,36,0.07);border:1px solid rgba(251,191,36,0.2);border-radius:10px;padding:16px 20px;margin-top:18px;font-size:13.5px;color:#fde68a;line-height:1.7}
+  .conclu .clabel{color:var(--yellow);display:block;margin-bottom:8px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
+  .conclu .cline{display:block;color:var(--heading);margin-bottom:6px;font-size:14px}
+  .sw{display:flex;align-items:center;gap:18px;margin-bottom:18px}
+  .sb{width:72px;height:72px;border-radius:50%;border:3px solid var(--green);display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(52,211,153,0.08);flex-shrink:0}
+  .sb .sn{font-family:'JetBrains Mono',monospace;font-size:1.6rem;font-weight:700;color:var(--green);line-height:1}
+  .sb .sl{font-size:9px;color:var(--sub);text-transform:uppercase;letter-spacing:.06em}
+  .sd{font-size:13.5px;color:var(--sub)}
+  .sd strong{color:var(--heading);display:block;font-size:1rem;margin-bottom:3px}
+
+  footer{background:var(--surface);border-top:1px solid var(--border);margin-top:50px;padding:22px;font-size:11.5px;color:#4a5080;line-height:1.65}
+  @media(max-width:700px){
+    h1{font-size:2rem}.kg,.rb-grid{grid-template-columns:repeat(2,1fr)}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- HERO -->
+<header class="hero">
+  <div class="badge">✅ REBOND CONFIRMÉ · +14,60% en séance · Le marché valide le T1 · 23,6% Fib testé · RSI 46 = marge disponible</div>
+  <h1>Vusi<span>on</span></h1>
+  <p class="hero-ct">Mise à jour — <strong>23/04/2026 16h35</strong> · Séance en cours · Temps Réel PRT 16:34 · Analyse initiale publiée le 22/04/2026 (voir Vusion-Analyse-22042026)</p>
+  <p class="tagline">La réaction du marché au T1 2026 se concrétise enfin. Le titre bondit de +14,60% avec un volume exceptionnel. Le cours teste exactement le 23,6% Fibonacci (142,5 €), première résistance technique clé. RSI à 46 — de la marge reste disponible malgré le rebond.</p>
+
+  <div class="course-line">
+    <span>142,1 €</span>
+    <span class="upb">▲ +14,60 % 🚀</span>
+    <span style="font-size:.85rem;color:var(--sub);font-family:'Exo 2',sans-serif;font-weight:400">VU · Euronext Paris · SBF 120 · Compartiment A</span>
+  </div>
+  <div class="hmeta">
+    <span>📅 <strong>Jeudi 23 avril 2026 — 16h35 · Séance en cours</strong></span>
+    <span>📊 RSI(14) : <strong>46,40</strong> neutre · MACD : <strong>−15,31</strong> (amélioration nette)</span>
+    <span>📦 Volume : <strong>240 859</strong> — très fort · signal de conviction</span>
+    <span>⚡ <strong>Gap up confirmé</strong> : 118,8 € (clôture 21/04) → 142,1 € = <strong>+19,6%</strong></span>
+  </div>
+
+  <!-- REBOND CONFIRMÉ -->
+  <div class="rebond-box">
+    <h2>✅ Le rebond s'est matérialisé — Amplitude de +19,6% depuis la clôture du 21/04</h2>
+    <div class="rb-grid">
+      <div class="rk">
+        <div class="rkl">Clôture 21/04</div>
+        <div class="rkv y">118,8 €</div>
+        <div class="rks">Avant communiqué 17h40</div>
+      </div>
+      <div class="rk">
+        <div class="rkl">Cours 23/04</div>
+        <div class="rkv">142,1 €</div>
+        <div class="rks">+14,60% en séance</div>
+      </div>
+      <div class="rk">
+        <div class="rkl">Gap total vs 21/04</div>
+        <div class="rkv">+19,6%</div>
+        <div class="rks">+23,3 € depuis communiqué</div>
+      </div>
+      <div class="rk">
+        <div class="rkl">RSI malgré +14,6%</div>
+        <div class="rkv b">46,40</div>
+        <div class="rks">Neutre · marge disponible !</div>
+      </div>
+    </div>
+  </div>
+
+  <p class="npc" style="margin-top:14px">⚠️ NPC — Analyse personnelle à titre informatif uniquement. Pas un conseil en investissement. DYOR.</p>
+</header>
+
+<!-- BILAN ANALYSE PRÉCÉDENTE -->
+<section>
+  <div class="stitle">Bilan vs Analyse du 22/04 au Matin</div>
+  <div class="bilan">
+    <h3>Ce qui s'est passé — Analyse comparée</h3>
+    <div class="bl-row">
+      <span class="bl-label">Gap up prévu</span>
+      <span class="bl-val g">✅ Confirmé</span>
+      <span class="bl-comment">Amplitude inconnue → en réalité +19,6% (de 118,8 à ~142 €)</span>
+    </div>
+    <div class="bl-row">
+      <span class="bl-label">RSI post-rebond</span>
+      <span class="bl-val g">46,40 ← surprenant</span>
+      <span class="bl-comment">Pas en surachat malgré +14,6% — signal fort de rebond sain</span>
+    </div>
+    <div class="bl-row">
+      <span class="bl-label">Volume</span>
+      <span class="bl-val g">240 859 — fort</span>
+      <span class="bl-comment">Conviction institutionnelle · rachat VAD ?</span>
+    </div>
+    <div class="bl-row">
+      <span class="bl-label">MACD</span>
+      <span class="bl-val y">−15,31 (améliore)</span>
+      <span class="bl-comment">Encore négatif mais progression visible vs 22/04 (−16,58)</span>
+    </div>
+    <div class="bl-row">
+      <span class="bl-label">Résistance 23,6% Fib</span>
+      <span class="bl-val y">142,5 € · Testé !</span>
+      <span class="bl-comment">Cours actuel 142,1 € = teste exactement ce niveau</span>
+    </div>
+    <div class="bl-row">
+      <span class="bl-label">Euroland Corporate</span>
+      <span class="bl-val g">Achat · 250 €</span>
+      <span class="bl-comment">Réitéré au matin du 22/04 post-communiqué</span>
+    </div>
+  </div>
+</section>
+
+<!-- ALERTES MISE À JOUR -->
+<section>
+  <div class="stitle">Alertes — Situation au 23/04 16h35</div>
+
+  <div class="alert ag">
+    <span class="ico">🚀</span>
+    <div><strong>Le marché valide enfin les résultats T1 2026 — +14,60% en séance · Volume exceptionnel 240 859</strong>
+    Après une longue consolidation depuis l'ATH à 278,9 €, le marché envoie un signal fort de rebond sur les résultats T1 2026. Le volume de 240 859 titres échangés est nettement supérieur aux moyennes récentes — ce n'est pas un mouvement spéculatif isolé, c'est un rachat significatif avec conviction. La VAD (vente à découvert) qui s'était accumulée pendant la baisse commence vraisemblablement à se racheter.</div>
+  </div>
+
+  <div class="alert ag">
+    <span class="ico">📊</span>
+    <div><strong>RSI à 46 malgré +14,6% — Signal technique exceptionnel — Beaucoup de marge haussière</strong>
+    C'est LE signal technique le plus important de cette séance. Après un bond de +14,60%, le RSI n'est qu'à 46 — loin du seuil de surachat à 70. Cela signifie que le titre partait d'une position de survente extrême (RSI était à 35 le 21/04) et que le rebond dispose encore d'une marge technique considérable. Ce n'est pas un rebond "épuisé" — la structure haussière peut se prolonger.</div>
+  </div>
+
+  <div class="alert ag">
+    <span class="ico">🎯</span>
+    <div><strong>Le cours teste exactement le 23,6% Fibonacci (142,5 €) — Niveau technique décisif</strong>
+    La clôture de la séance au-dessus ou en dessous de 142,5 € sera le signal technique clé. Un franchissement en clôture au-dessus du 23,6% Fib (142,5 €) ouvrirait la voie vers le 38,2% (168,6 €) puis 50% (189,6 €). Une clôture juste en dessous signifierait une résistance à surveiller demain, mais n'invaliderait pas la thèse haussière avec un RSI à 46.</div>
+  </div>
+
+  <div class="alert ag">
+    <span class="ico">💼</span>
+    <div><strong>Euroland Corporate · Achat · 250 € — Réitéré le 22/04 au matin post-communiqué</strong>
+    Euroland Corporate, qui couvre le dossier en détail, a réitéré sa recommandation Achat et son objectif de cours de 250 € au matin du 22/04, juste après la publication des résultats T1. Cet objectif représente +76% depuis le cours actuel de 142 €. Le consensus 8 analystes d'investing.com reste à 259,75 € (max 290 €). Aucune révision à la baisse constatée — tous les analystes maintiennent ou relèvent.</div>
+  </div>
+
+  <div class="alert aw">
+    <span class="ico">⚠️</span>
+    <div><strong>Nuance importante — Ralentissement attendu au S2 · Fin du déploiement Walmart USA fin 2026</strong>
+    Le communiqué précise que le déploiement EdgeSense chez Walmart USA "devrait atteindre un rythme maximum au cours des deux prochains trimestres afin de finaliser les installations cette année". Cela signifie que la croissance en Amériques sera plus forte au S1 qu'au S2. Le marché a intégré le S1 fort — mais la décélération S2 Amériques est un risque à ne pas ignorer lors des prochaines publications (CA S1 le 30 juillet).</div>
+  </div>
+
+  <div class="alert ab">
+    <span class="ico">📅</span>
+    <div><strong>Conférences Berenberg (19 mai NY) + Bernstein (21 mai Nice) — Révisions analystes attendues</strong>
+    Ces deux conférences investisseurs majeures, prévues à moins d'un mois, seront l'occasion pour les analystes de mettre à jour leurs modèles post-T1 2026. Avec un CA à +26% en données ajustées et des VAS à +53%, les objectifs de cours sous 200 € semblent désormais obsolètes pour la majorité des maisons d'analyse. Des révisions à la hausse sont très probables dans les prochaines semaines.</div>
+  </div>
+</section>
+
+<!-- KPI MISE À JOUR -->
+<section>
+  <div class="stitle">KPIs Clés — Séance du 23/04/2026 16h35</div>
+  <div class="kg">
+    <div class="kpi"><div class="kl">Cours (TR 16:34)</div><div class="kv">142,1 €</div><div class="kd ku">▲ +14,60% 🚀</div><div class="ks">PRT Temps Réel</div></div>
+    <div class="kpi"><div class="kl">Gap vs clôt. 21/04</div><div class="kv">+19,6%</div><div class="kd ku">118,8 € → 142,1 €</div><div class="ks">+23,3 € depuis CP</div></div>
+    <div class="kpi"><div class="kl">RSI(14)</div><div class="kv">46,40</div><div class="kd kw">⚡ Neutre · marge!</div><div class="ks">Partait de 35 (survente)</div></div>
+    <div class="kpi"><div class="kl">MACD Zéro Lag</div><div class="kv">−15,31</div><div class="kd ku">▲ Améliore</div><div class="ks">vs −16,58 le 22/04</div></div>
+    <div class="kpi"><div class="kl">Volume séance</div><div class="kv">240 859</div><div class="kd ku">Très fort</div><div class="ks">Signal de conviction</div></div>
+    <div class="kpi"><div class="kl">Fib 23,6% (clé)</div><div class="kv">142,5 €</div><div class="kd kw">⚡ Testé exactement</div><div class="ks">Résistance CT decisive</div></div>
+    <div class="kpi"><div class="kl">Fib 38,2%</div><div class="kv">168,6 €</div><div class="kd ki">→ Prochaine cible</div><div class="ks">+19% depuis ici</div></div>
+    <div class="kpi"><div class="kl">Fib 50%</div><div class="kv">189,6 €</div><div class="kd ki">→ Cible MT</div><div class="ks">+34% depuis ici</div></div>
+    <div class="kpi"><div class="kl">Euroland Corporate</div><div class="kv">250 €</div><div class="kd ku">Achat réitéré</div><div class="ks">22/04/2026 matin</div></div>
+    <div class="kpi"><div class="kl">Consensus 8 analys.</div><div class="kv">259,75 €</div><div class="kd ku">+83% upside</div><div class="ks">Max 290 €</div></div>
+    <div class="kpi"><div class="kl">CA T1 IFRS</div><div class="kv">289 M€</div><div class="kd ku">+34%</div><div class="ks">Communiqué 21/04</div></div>
+    <div class="kpi"><div class="kl">VAS T1</div><div class="kv">51 M€</div><div class="kd ku">+53%</div><div class="ks">17% du CA total</div></div>
+  </div>
+</section>
+
+<!-- FIBONACCI MISE À JOUR -->
+<section>
+  <div class="stitle">Fibonacci Mis à Jour — Situation au 23/04 · 23,6% Testé</div>
+  <div class="fw">
+    <h3>Fib (100,4 € = 0% → 278,9 € = 100%) — Cours à 142,1 € teste le 23,6% (142,5 €)</h3>
+    <p>La première résistance Fibonacci est testée exactement aujourd'hui. Le franchissement en clôture serait un signal haussier fort ouvrant vers 168,6 € puis 189,6 €. La clôture de cette séance est donc décisive techniquement.</p>
+
+    <div class="frow ath"><div class="flvl">100% — ATH absolu</div><div class="fbw"><div class="fb" style="width:100%;background:rgba(129,140,248,0.3)"></div></div><div class="fp">278,9 € ← objectif LT</div></div>
+    <div class="frow res"><div class="flvl">61,8% — Golden Ratio</div><div class="fbw"><div class="fb" style="width:61.8%;background:rgba(56,189,248,0.3)"></div></div><div class="fp">210,7 €</div></div>
+    <div class="frow res"><div class="flvl">50%</div><div class="fbw"><div class="fb" style="width:50%;background:rgba(56,189,248,0.35)"></div></div><div class="fp">189,6 € ← cible MT</div></div>
+    <div class="frow res"><div class="flvl">38,2%</div><div class="fbw"><div class="fb" style="width:38.2%;background:rgba(56,189,248,0.4)"></div></div><div class="fp">168,6 € ← prochaine cible</div></div>
+    <div class="frow cours"><div class="flvl">↑ 23,6% · TESTÉ !</div><div class="fbw"><div class="fb" style="width:23.6%;background:var(--green)"></div></div><div class="fp">142,5 € ← cours 142,1 € !</div></div>
+    <div class="frow sup"><div class="flvl">Gap-up origine</div><div class="fbw"><div class="fb" style="width:10.4%;background:rgba(52,211,153,0.25)"></div></div><div class="fp">118,8 € (clôt. 21/04)</div></div>
+    <div class="frow"><div class="flvl">0% — Plancher</div><div class="fbw"><div class="fb n" style="width:1%"></div></div><div class="fp">100,4 €</div></div>
+
+    <div class="fnote">
+      <strong style="color:var(--green)">Signal clé séance 23/04 :</strong> Le cours est à 142,1 € vs résistance Fibonacci 23,6% à 142,5 €. <strong>La clôture de ce soir est décisive</strong> :
+      — Clôture <strong style="color:var(--green)">AU-DESSUS de 142,5 €</strong> → validation du 23,6% → prochain objectif 168,6 € (38,2% Fib)
+      — Clôture <strong style="color:var(--yellow)">légèrement en dessous de 142,5 €</strong> → résistance tenue ce soir, mais le RSI à 46 laisse largement de la marge pour revenir demain
+      — Support CT maintenant identifié : <strong>118,8 €</strong> (niveau de clôture du 21/04, origine du gap)
+      — RSI 46 = le rebond a de l'énergie disponible, ce n'est pas un signal épuisé
+    </div>
+  </div>
+</section>
+
+<!-- CONSENSUS -->
+<section>
+  <div class="stitle">Couverture Analystes — Post-Résultats T1 2026</div>
+  <div class="cons-box">
+    <div class="cons-inner">
+      <div class="big">259,75 €</div>
+      <div style="font-size:13.5px;color:#6872a8">
+        <strong style="color:var(--heading);display:block;margin-bottom:3px">Consensus 8 analystes · Achat Fort · 6 Achat / 2 Conserver · Aucun Vendre · investing.com</strong>
+        Max 290 € · Min 210 €. Euroland Corporate réitère Achat 250 € le matin du 22/04 (post-communiqué). Ces objectifs ont été établis avant les résultats T1 2026 — les conférences Berenberg (19 mai) et Bernstein (21 mai) devraient générer des révisions à la hausse. Le consensus actuel de 259,75 € représente +83% depuis le cours actuel de 142,1 €. Aucun analyste ne recommande la vente.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VERDICT MISE À JOUR -->
+<section>
+  <div class="stitle">Mon Avis Personnel — Mise à Jour</div>
+  <div class="verdict">
+    <div class="sw">
+      <div class="sb">
+        <div class="sn">8</div>
+        <div class="sl">/10</div>
+      </div>
+      <div class="sd">
+        <strong>Score maintenu à 8/10 · La réaction du marché confirme la thèse · RSI 46 malgré +14,6% = rebond sain avec marge · 23,6% Fibonacci test décisif en clôture</strong>
+      </div>
+    </div>
+
+    <h3>Ce que la séance du 23 avril nous confirme :</h3>
+    <p>La réaction du marché aujourd'hui valide l'analyse fondamentale. Le titre avait injustement pâti d'un sentiment négatif sur les tech françaises ces derniers mois — la chute de ~278 € à ~100 € était excessive au vu des fondamentaux (T1 +34% CA, VAS +53%, VusionCloud +131% YoY, Carrefour + Walmex, guidance réitérée). La séance de ce jour avec +14,60% et un volume de 240 859 titres montre une reprise de position institutionnelle et vraisemblablement des rachats de VAD. Le signal le plus remarquable est le RSI à 46 malgré ce bond : le titre partait d'une survente extrême (RSI 35 le 21/04) et le rebond ne l'a ramené qu'à une zone neutre. Ce n'est pas un rebond spéculatif de court terme — c'est un retournement de sentiment avec de la marge technique devant lui.</p>
+
+    <h3 style="margin-top:14px">Ce qu'il faut surveiller maintenant :</h3>
+    <p>La clôture au-dessus ou en dessous du 23,6% Fibonacci (142,5 €) définira le message technique de la séance. Plus important : le MACD Zéro Lag reste à −15,31 — son franchissement de la ligne zéro sera le prochain signal de confirmation d'un retournement structurel. En attendant, le RSI à 46 est une invitation à ne pas sous-estimer la marge de progression disponible. À moyen terme, les jalons restent : CA S1 le 30 juillet et Résultats S1 le 21 septembre. La décélération S2 (fin Walmart USA) est le seul nuage visible — mais elle était déjà dans le communiqué du 21 avril, et le marché l'a intégrée en maintenant quand même +14,60%.</p>
+
+    <div class="conclu">
+      <span class="clabel">⚡ Niveaux Techniques Mis à Jour — 23/04/2026 16h35</span>
+      <span class="cline">COURS : 142,1 € (+14,60%) · SUPPORT CT : 118,8 € (clôt. 21/04 = origine gap) · 100,4 € (plancher absolu)</span>
+      <span class="cline">RÉSISTANCE IMMÉDIATE : 142,5 € (23,6% Fib · testé en séance) · si franchie → 168,6 € (38,2% Fib = +19%)</span>
+      <span class="cline">CIBLES MT : 168,6 € (38,2% Fib) → 189,6 € (50% Fib = +34%) → 210,7 € (61,8% = +48%)</span>
+      <span style="color:#fde68a">
+        🎯 <strong style="color:var(--yellow)">Signal décisif ce soir</strong> : clôture au-dessus de 142,5 € → confirmation 23,6% Fib franchi<br>
+        📊 <strong style="color:var(--yellow)">RSI 46</strong> : marge haussière disponible → pas d'épuisement du rebond<br>
+        📊 <strong style="color:var(--yellow)">MACD</strong> : encore négatif (−15,31) → son franchissement du zéro = signal de retournement structurel<br>
+        📅 <strong style="color:var(--yellow)">19-21 mai</strong> : Berenberg + Bernstein → révisions analystes probables à la hausse<br>
+        📅 <strong style="color:var(--yellow)">30 juillet</strong> : CA S1 2026 · ~800-900 M€e · test de la guidance<br>
+        ⚠️ Nuage S2 : décélération Amériques attendue (fin Walmart USA) → à surveiller au 30 juillet
+      </span>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<footer>
+  <div style="max-width:980px;margin:0 auto;padding:0 20px">
+    <strong style="color:#6872a8;font-size:12px">Sources documentées et vérifiées :</strong><br>
+    Graphique ProRealTime 1S VU (23/04/2026 16:34, Temps Réel) · Cours 142,1 € (+14,60%) · RSI 46,40 · MACD Zéro Lag −15,31 · Volume 240 859 · Fib (100,4€=0% → 278,9€=100%) : 23,6% = 142,5 € (testé) · 38,2% = 168,6 € · 50% = 189,6 € · 61,8% = 210,7 € · Clôture 21/04 : 118,8 € (avant communiqué) → gap confirmé +19,6% · Euroland Corporate : Achat réitéré, objectif 250 € (boursedirect.fr, 22/04/2026 08:00) · Consensus 8 analystes : 259,75 € moy. (max 290 €, min 210 €), 6 Achat / 2 Conserver (investing.com) · Communiqué officiel Vusion 21/04/2026 17h40 : CA IFRS 289 M€ (+34%), CA ajusté 294 M€ (+26%, +36% cc), VAS 51 M€ (+53%), VAS récurrent 28 M€ (+61%), Commandes 316 M€, VusionCloud 435 M ESL (+131% YoY), Carrefour exclusivité 3 ans EU, Walmex 30/03, RN 2025 révisé 142 M€ (change latent +58 M€), Guidance 2026 réitérée (+15-20% CA, VAS +40%, EBITDA +100 bps) · Vusion +14,60% jeudi sur résultats T1 2026 (investing.com, 23/04/2026) · Ralentissement S2 attendu : fin déploiement Walmart USA en 2026 (ideal-investisseur.fr, 22/04/2026) · Calendrier : Berenberg 19 mai NY · Bernstein 21 mai Nice · CA S1 30 juil. · Résultats S1 21 sept. · CA T3 20 oct.
+    <br><br>
+    <span style="color:#3a4060">Analyse réalisée le <strong style="color:#4a5080">23 avril 2026 à 16h35</strong> · Mise à jour de l'analyse du 22/04/2026 · NPC — Pas un conseil en investissement · DYOR · Performances passées ne préjugent pas des performances futures.</span>
+  </div>
+</footer>
+
+</body>
+</html>
